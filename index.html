@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Sielzada V3</title>
+    <style>
+        body { background: #0d0d0d; color: white; font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px; }
+        .container { background: #121212; width: 360px; padding: 25px; border-radius: 20px; border: 1px solid #222; }
+        
+        h2 { text-align: center; font-size: 1.2rem; margin-bottom: 20px; }
+        
+        .item { background: #1a1a1a; padding: 15px; border-radius: 12px; margin-bottom: 15px; }
+        
+        .row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+        
+        input[type=range] { width: 100%; accent-color: #ff8c00; cursor: pointer; }
+        
+        .btn-abrir { 
+            width: 100%; padding: 15px; background: #ff8c00; border: none; 
+            border-radius: 10px; color: white; font-weight: bold; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>PAINEL SIELZADA V3</h2>
+
+    <div class="item">
+        <div class="row">
+            <span>Aimbot Legit</span>
+            <input type="checkbox">
+        </div>
+    </div>
+
+    <div class="item">
+        <div class="row">
+            <span>Sensibilidade Eixo Y</span>
+            <span id="valorY" style="color: #ff8c00;">0</span>
+        </div>
+        <input type="range" id="sliderY" min="0" max="360" value="0" oninput="atualizar(this.value)">
+    </div>
+
+    <button class="btn-abrir" onclick="abrirJogo()">ABRIR FREE FIRE</button>
+</div>
+
+<script>
+    function atualizar(val) {
+        document.getElementById('valorY').innerText = val;
+        // Aqui você integraria com a ponte JNI se fosse um app real
+        console.log("Sensibilidade Y definida para: " + val);
+    }
+
+    function abrirJogo() {
+        alert("Iniciando otimização...");
+        // Lógica de inicialização aqui
+    }
+</script>
+
+</body>
+</html>
